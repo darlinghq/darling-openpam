@@ -2,7 +2,7 @@
 
 ## Upstream URL
 
-https://github.com/apple-oss-distributions/OpenPAM/tree/OpenPAM-28.40.1
+https://github.com/apple-oss-distributions/OpenPAM/tree/OpenPAM-35
 
 ## Updating Source
 

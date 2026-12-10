@@ -24,6 +24,7 @@ add_darling_library(pam.2 SHARED
 	openpam/lib/openpam_borrow_cred.c
 	openpam/lib/openpam_configure.c
 	openpam/lib/openpam_dispatch.c
+	openpam/lib/openpam_apple_chains.c
 	openpam/lib/openpam_dynamic.c
 	openpam/lib/openpam_findenv.c
 	openpam/lib/openpam_free_data.c
